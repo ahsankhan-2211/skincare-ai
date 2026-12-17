@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: skincare_ai_db
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-skincare}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-skincare_secret}
+      POSTGRES_DB: ${POSTGRES_DB:-skincare_ai}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U skincare -d skincare_ai"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./backend
+    container_name: skincare_ai_backend
+    env_file:
+      - ./backend/.env.example
+    environment:
+      DATABASE_URL: postgresql+psycopg://skincare:skincare_secret@postgres:5432/skincare_ai
+      PRIVATE_STORAGE_DIR: /app/storage/encrypted_media
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - encrypted_media:/app/storage/encrypted_media
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: skincare_ai_frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  pg_data:
+  encrypted_media:

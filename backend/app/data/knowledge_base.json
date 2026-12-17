@@ -1,0 +1,83 @@
+[
+  {
+    "id": "kb-dry-skin",
+    "topic": "Dry Skin (Xerosis)",
+    "source": "American Academy of Dermatology (AAD) Patient Education Principles",
+    "keywords": ["dry skin", "xerosis", "flaky", "rough", "tight", "dehydrated", "moisturizer", "khushk jild", "khushki", "خشک جلد"],
+    "en": "Dry skin (medically called xerosis) happens when the outer skin barrier loses water and protective natural lipids. Common contributors include dry weather, hot showers, harsh soaps, and aging. General supportive habits include taking short lukewarm showers, using fragrance-free gentle cleansers, and applying a thick cream or ointment containing ceramides, glycerin, or petrolatum while skin is slightly damp. Consult a dermatologist if dryness cracks, bleeds, or causes severe itching.",
+    "ur": "خشک جلد (جسے طبی زبان میں زیروسس کہا جاتا ہے) اس وقت ہوتی ہے جب جلد کی بیرونی حفاظتی تہہ میں نمی اور قدرتی چکنائی کم ہو جاتی ہے۔ گرم پانی سے غسل، تیز صابن اور خشک موسم اس کی عام وجوہات ہیں۔ ہلکے نیم گرم پانی کا استعمال، خوشبو سے پاک نرم کلینزر، اور نہانے کے فوراً بعد نم جلد پر سیرامائیڈز یا گلیسرین والی موئسچرائزنگ کریم لگانا مددگار ثابت ہوتا ہے۔ اگر جلد پھٹنے لگے یا شدید خارش ہو تو ماہرِ امراضِ جلد (ڈرماتولوجسٹ) سے مشورہ کریں۔",
+    "roman_ur": "Khushk jild (dry skin / xerosis) tab hoti hai jab skin ki upri hifazati layer mein nami aur qudrati lipids kam ho jate hain. Garam pani se nahana, tez sabun aur khushk mausam iski aam wajoohaat hain. Neem garam pani, fragrance-free gentle cleanser aur nahane ke baad halka geeli jild par ceramides ya glycerin wali cream lagana mufeed hota hai. Agar jild phat rahi ho ya shadeed kharish ho to dermatologist se rujoo karein."
+  },
+  {
+    "id": "kb-eczema",
+    "topic": "Eczema (Atopic Dermatitis)",
+    "source": "National Eczema Association & NHS Dermatology Reference",
+    "keywords": ["eczema", "atopic dermatitis", "itchy patch", "rash", "flare", "khujli", "kharish", "ایگزیما", "خارش"],
+    "en": "Eczema (commonly atopic dermatitis) is a non-contagious inflammatory skin condition linked with a sensitive skin barrier and overactive immune response. It often causes dry, itchy, discolored or reddened patches. Common triggers include fragrances, wool, sweat, stress, and dry air. Supportive daily care centers on frequent bland, fragrance-free moisturization and gentle cleansing. Because eczema varies from person to person, consult a qualified dermatologist for an accurate diagnosis and safe treatment plan.",
+    "ur": "ایگزیما (عام طور پر ایٹوپک ڈرماٹائٹس) ایک غیر متعدی جلدی کیفیت ہے جو کسی دوسرے شخص کو چھونے سے نہیں پھیلتی۔ اس میں جلد کی حفاظتی تہہ حساس ہو جاتی ہے جس سے خشکی، خارش اور سرخی یا رنگت میں تبدیلی والے دھبے بن سکتے ہیں۔ خوشبو والی مصنوعات، اون، پسینہ اور خشک ہوا اسے بڑھا سکتے ہیں۔ روزانہ خوشبو سے پاک موئسچرائزر لگانا مدد دیتا ہے، تاہم درست تشخیص اور محفوظ علاج کے لیے ماہرِ امراضِ جلد سے معائنہ کروائیں۔",
+    "roman_ur": "Eczema (atopic dermatitis) ek non-contagious skin condition hai jo chhoone se nahi phailti. Is mein skin barrier kamzor aur sensitive ho jata hai jis se khushki, shadeed kharish aur surkhi ya patchy skin ho sakti hai. Khushbu wali products, wool, paseena aur khushk hawa isay trigger kar sakte hain. Rozana fragrance-free moisturizer lagana madadgar hai, lekin sahi tashkhees aur ilaj ke liye qualified dermatologist se mashwara zaroori hai."
+  },
+  {
+    "id": "kb-acne",
+    "topic": "Acne Basics",
+    "source": "AAD Acne Patient Information Guidelines",
+    "keywords": ["acne", "pimples", "blackheads", "whiteheads", "breakouts", "clogged pores", "sebum", "daane", "keel muhase", "کیل مہاسے", "دانے"],
+    "en": "Acne occurs when pores (hair follicles) become clogged with natural skin oil (sebum) and dead skin cells, sometimes accompanied by inflammation or skin bacteria. Helpful general habits include washing gently twice daily with a mild non-comedogenic cleanser, avoiding squeezing or picking spots (which increases scarring risk), using oil-free moisturizers, and wearing broad-spectrum SPF 30+. Consult a dermatologist for painful, cystic, or scarring acne.",
+    "ur": "کیل مہاسے (ایکنی) اس وقت بنتے ہیں جب جلد کے مسام قدرتی چکنائی (سیبم) اور مردہ خلیوں سے بند ہو جاتے ہیں اور وہاں سوزش پیدا ہو جاتی ہے۔ دن میں دو بار نرم نان کامیڈوجینک کلینزر سے چہرہ دھونا، دانوں کو دبانے یا نوچنے سے پرہیز کرنا (تاکہ نشان نہ بنیں)، اور تیل سے پاک موئسچرائزر اور SPF 30+ سن اسکرین استعمال کرنا مفید عادات ہیں۔ اگر دانے تکلیف دہ ہوں یا گہرے نشان چھوڑ رہے ہوں تو ڈرماتولوجسٹ سے رابطہ کریں۔",
+    "roman_ur": "Acne (keel muhase / daane) tab bante hain jab skin ke pores qudrati oil (sebum) aur dead cells se band ho jate hain aur wahan sujan ho jati hai. Din mein do baar mild non-comedogenic cleanser se munh dhona, daanon ko dabane ya nochne se bachna (taake daagh na padein), aur oil-free moisturizer aur SPF 30+ use karna behtar aadat hai. Dard wale ya daagh chhorne wale acne ke liye dermatologist se consult karein."
+  },
+  {
+    "id": "kb-irritation",
+    "topic": "Skin Irritation & Contact Sensitivity",
+    "source": "British Association of Dermatologists (BAD) Contact Dermatitis Guide",
+    "keywords": ["irritation", "contact dermatitis", "allergy", "burning", "stinging", "redness", "jalan", "surkhi", "جلن", "سرخی", "الرجی"],
+    "en": "Common causes of skin irritation include harsh soaps, fragranced skincare, active acids or retinoids used too aggressively, rough fabrics, nickel jewelry, and environmental friction. When irritation occurs, pausing new or strongly scented products and switching to a plain, bland cleanser and barrier cream often helps settle mild sensitivity. Seek medical evaluation if irritation spreads, blisters, or persists.",
+    "ur": "جلد میں جلن یا سرخی کی عام وجوہات میں تیز صابن، خوشبو دار کاسمیٹکس، سخت کیمیکل کلینزر، مصنوعی زیورات (نکل) اور رگڑ شامل ہیں۔ جلن کی صورت میں نئی یا خوشبو والی مصنوعات عارضی طور پر بند کر کے سادہ اور نرم موئسچرائزر استعمال کرنا بہتر ہوتا ہے۔ اگر جلن پھیل رہی ہو، چھالے بن رہے ہوں یا آرام نہ آ رہا ہو تو ڈاکٹر سے معائنہ کروائیں۔",
+    "roman_ur": "Jild mein jalan ya surkhi ki aam wajoohaat mein tez sabun, khushbu wale cosmetics, harsh acids, artificial jewelry aur ragar shamil hain. Jalan hone par nayi ya scented products rok kar simple gentle cleanser aur barrier cream use karein. Agar jalan phail rahi ho, chhaale ban rahe hon ya theek na ho rahi ho to doctor ko dikhayein."
+  },
+  {
+    "id": "kb-hygiene",
+    "topic": "General Skin Hygiene",
+    "source": "World Health Organization & Dermatology Hygiene Best Practices",
+    "keywords": ["hygiene", "clean", "wash", "shower", "sweat", "towel", "safai", "nahana", "صفائی", "جلد کی صفائی"],
+    "en": "Maintaining healthy skin hygiene means removing sweat, dirt, and pollutants without stripping your natural skin barrier. Use lukewarm water and mild pH-balanced cleansers, wash hands regularly, shower after heavy sweating, change pillowcases and towels frequently, and avoid abrasive scrubs or alcohol-heavy products that damage healthy barrier lipids.",
+    "ur": "جلد کی اچھی صفائی کا مطلب یہ ہے کہ پسینے اور میل کچیل کو صاف کیا جائے مگر جلد کی قدرتی حفاظتی تہہ کو نقصان نہ پہنچے۔ نیم گرم پانی اور ہلکے کلینزر استعمال کریں، باقاعدگی سے ہاتھ دھوئیں، زیادہ پسینے کے بعد غسل کریں، تولیہ اور تکیے کا غلاف صاف رکھیں، اور سخت اسکرب سے بچیں۔",
+    "roman_ur": "Skin ki achi safai ka matlab hai paseena aur gandagi saaf karna bina skin barrier ko nuksan pahunchaye. Neem garam pani aur mild cleanser use karein, baqaidagi se haath dhoyein, zyada paseene ke baad nahayein, saaf towel aur pillowcase use karein, aur sakht scrubs se bachein."
+  },
+  {
+    "id": "kb-spf",
+    "topic": "Sun Protection & SPF Meaning",
+    "source": "Skin Cancer Foundation & AAD Photoprotection Guidance",
+    "keywords": ["spf", "sunscreen", "sunblock", "uv", "uva", "uvb", "sun protection", "dhoop", "سن اسکرین", "دھوپ"],
+    "en": "SPF stands for Sun Protection Factor. It measures how well a sunscreen protects skin from UVB rays (the primary cause of sunburn). Choose a Broad-Spectrum SPF 30 or higher sunscreen so it also shields against UVA rays, which contribute to premature aging and uneven pigmentation. Apply generously 15 minutes before sun exposure and reapply every 2 hours outdoors, along with hats and shade—across all skin tones.",
+    "ur": "ایس پی ایف (SPF) کا مطلب سن پروٹیکشن فیکٹر ہے۔ یہ بتاتا ہے کہ سن اسکرین جلد کو سورج کی UVB شعاعوں (جو جلن کا باعث بنتی ہیں) سے کتنی حفاظت فراہم کرتی ہے۔ براڈ اسپیکٹرم SPF 30 یا اس سے زیادہ والی سن اسکرین استعمال کریں تاکہ UVA شعاعوں سے بھی بچاؤ ہو سکے۔ دھوپ میں نکلنے سے 15 منٹ پہلے لگائیں اور باہر رہنے کی صورت میں ہر دو گھنٹے بعد دوبارہ لگائیں۔",
+    "roman_ur": "SPF ka matlab Sun Protection Factor hai. Ye batata hai ke sunscreen aapko UVB rays (jo sunburn karti hain) se kitna bachati hai. Broad-Spectrum SPF 30 ya us se zyada use karein taake UVA rays se bhi hifazat ho jo jild par daagh aur aging laati hain. Dhoop mein jane se 15 minute pehle lagayein aur har 2 ghante baad reapply karein—ye har skin tone ke liye zaroori hai."
+  },
+  {
+    "id": "kb-dermatologist",
+    "topic": "When to Consult a Dermatologist",
+    "source": "AAD & BAD Clinical Referral Guidance",
+    "keywords": ["consult", "dermatologist", "doctor", "mole", "changing spot", "when to see", "bleeding", "doctor ko kab dikhayein", "ڈاکٹر", "ماہر امراض جلد"],
+    "en": "You should consult a qualified dermatologist whenever a skin change is persistent (lasting over 2 weeks), painful, oozing, bleeding, or affecting daily comfort. Schedule prompt assessment for any mole or spot that changes in size, shape, or color, looks asymmetrical, or fails to heal. Educational apps and photos cannot replace an in-person clinical exam or dermoscopy.",
+    "ur": "اگر جلد کا کوئی مسئلہ دو ہفتوں سے زیادہ برقرار رہے، درد ہو، رساؤ یا خون آئے، یا روزمرہ زندگی متاثر ہو تو ماہرِ امراضِ جلد سے ضرور رجوع کریں۔ کسی بھی تل یا دھبے کے سائز، شکل یا رنگ میں تبدیلی، یا نہ بھرنے والے زخم کا فوری معائنہ کروائیں۔ کوئی بھی ایپ یا تصویر ڈاکٹر کے معائنے کا متبادل نہیں ہو سکتی۔",
+    "roman_ur": "Agar skin ka koi masla 2 hafton se zyada rahe, dard ho, paani ya khoon aaye to qualified dermatologist se zaroor mashwara karein. Kisi bhi til (mole) ya daagh ke size, shape ya rang mein tabdeeli ho ya zakhm na bhar raha ho to foran check karwayein. Koi bhi AI app ya photo doctor ke muaine ka mutabadil nahi hai."
+  },
+  {
+    "id": "kb-hair-scalp",
+    "topic": "Hair and Scalp Health",
+    "source": "AAD Scalp & Hair Care Educational Resources",
+    "keywords": ["scalp", "dandruff", "hair", "flaking", "itchy scalp", "baal", "khushki", "سر کی خشکی", "بال"],
+    "en": "The scalp is skin with dense hair follicles and oil glands. Flaking can result from dryness or seborrheic sensitivity. Gently massage mild shampoo into the scalp rather than scratching with fingernails, avoid excessively tight hairstyles, and seek dermatological evaluation for patchy hair loss, painful bumps, or thick stubborn scaling.",
+    "ur": "سر کی جلد میں بالوں کی جڑیں اور چکنائی پیدا کرنے والے غدود زیادہ ہوتے ہیں۔ خشکی یا سیبوریک حساسیت سے چھلکے بن سکتے ہیں۔ ناخنوں سے کھرچنے کے بجائے نرم شیمپو سے ہلکا مساج کریں، بالوں کو زیادہ کس کر نہ باندھیں، اور اگر بال گچھوں کی صورت میں جھڑیں یا سر پر زخم ہوں تو ڈاکٹر کو دکھائیں۔",
+    "roman_ur": "Sar ki jild (scalp) mein hair follicles aur oil glands zyada hote hain. Dandruff ya flaking khushki ya seborrheic sensitivity se ho sakti hai. Nakhun se kharochne ke bajaye mild shampoo se halka massage karein, baal zyada kas kar na bandhein, aur patchy hair fall ya dard wale daanon par dermatologist se milein."
+  },
+  {
+    "id": "kb-aging",
+    "topic": "Healthy Skin Aging",
+    "source": "Dermatology Photoprotection & Skin Biology Overview",
+    "keywords": ["aging", "wrinkles", "fine lines", "collagen", "photoaging", "jhuriyan", "جھریاں"],
+    "en": "Skin aging involves both natural biological collagen reduction and external photoaging from UV sunlight and pollution. Consistent daily broad-spectrum SPF 30+, gentle moisturizing, adequate sleep, and avoiding tobacco smoke are the strongest foundational habits to support resilient skin. Discuss prescription options such as topical retinoids with a qualified dermatologist.",
+    "ur": "جلد پر عمر کے اثرات قدرتی طور پر کولیجن کم ہونے اور سورج کی UV شعاعوں (فوٹو ایجنگ) کے باعث ظاہر ہوتے ہیں۔ روزانہ براڈ اسپیکٹرم سن اسکرین، مناسب موئسچرائزنگ، اچھی نیند اور تمباکو نوشی سے پرہیز جلد کو صحت مند رکھنے کے بنیادی اصول ہیں۔",
+    "roman_ur": "Skin aging qudrati taur par collagen kam hone aur dhoop ki UV rays (photoaging) ki wajah se hoti hai. Rozana broad-spectrum SPF 30+, halka moisturizing, achi neend aur smoking se parhez skin ko sehatmand rakhne mein madadgar hain."
+  }
+]
