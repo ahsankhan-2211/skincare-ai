@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "skincare-ai",
   "main": "src/index.ts",
-  "compatibility_date": "2026-12-18",
+  "compatibility_date": "2026-12-17",
   "compatibility_flags": ["nodejs_compat"],
   "observability": {
     "enabled": true,

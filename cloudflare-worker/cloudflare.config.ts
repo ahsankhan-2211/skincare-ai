@@ -3,7 +3,7 @@ import { bindings, defineConfig } from "cf/config";
 export default defineConfig({
 	worker: {
 		name: "skincare-ai",
-		compatibilityDate: "2026-12-18",
+		compatibilityDate: "2026-12-17",
 		compatibilityFlags: [
 			"nodejs_compat",
 		],
